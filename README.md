@@ -117,3 +117,11 @@ journal upload.
 
 Emilson Pereira Leite, Institute of Geosciences, University of Campinas
 (UNICAMP), Brazil — `emilson@unicamp.br`.
+
+## Laboratory affiliation
+
+This research software is associated with
+[DeepLab — Geophysics Laboratory](https://github.com/DeepLab-Unicamp),
+Institute of Geosciences, University of Campinas (UNICAMP), Brazil.
+
+[Laboratory website](https://www.ige.unicamp.br/geofisica/)
